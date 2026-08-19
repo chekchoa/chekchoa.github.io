@@ -3,6 +3,12 @@
     "name": "Newsletters",
     "description": "Carriage Hill Estates community newsletters",
     "files": [
+     {
+        "name": "August 2026",
+        "description": "CHE community newsletter for August 2026",
+        "auth_required": false,
+        "href": "/data/newsletters/newsletter-aug-2026.pdf"
+      },
       {
         "name": "Winter/Spring 2026",
         "description": "CHE community newsletter for Winter/Spring 2026",
